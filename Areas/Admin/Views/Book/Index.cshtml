@@ -1,0 +1,38 @@
+﻿@model List<Book>
+
+<h1>Book List</h1>
+
+<table class="table table-active table-striped">
+    <thead>
+        <tr>
+            <th>Book Title</th>
+            <th>Description</th>
+            <th>Author</th>
+            <th>Price</th>
+            <th>Category</th>
+        </tr>
+    </thead>
+
+    @* Did not add any of the details, edit, or delete links as I have not yet made the methods for those *@
+
+    <tbody>
+        @foreach (var eachBook in Model)
+        {
+            <tr>
+
+                <td>@eachBook.BookTitle</td>
+                <td>@eachBook.Description</td>
+                <td>@eachBook.Author</td>
+                <td>@eachBook.Price</td>
+                <td>@eachBook.category</td>              
+            </tr>    
+        }
+    </tbody>
+</table>
+
+<div class="col-md-12 text-end">
+
+    <a asp-controller="Book" asp-action="Create" class="btn btn-primary">Add New Book</a>
+
+</div>
+
